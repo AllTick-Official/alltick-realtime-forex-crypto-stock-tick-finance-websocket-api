@@ -14,6 +14,8 @@ AllTick provides market data for **stocks, forex, cryptocurrencies, precious met
 **Official Website:** https://alltick.co
 **API Documentation:** https://alltick.co/apis/en
 
+**Python 3.10+:** [Official AllTick Python SDK](https://github.com/AllTick-Official/alltick-python#install) — use `AllTickClient` to fetch quotes, historical candles, and order books, sample live WebSocket updates, or load candles into pandas.
+
 ---
 
 ## What is AllTick?

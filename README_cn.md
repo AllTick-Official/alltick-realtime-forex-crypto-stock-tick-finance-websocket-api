@@ -9,6 +9,8 @@ AllTick 提供覆盖**股票、外汇、加密货币、贵金属、原油及全�
 **官方网站：** https://alltick.co
 **API 文档：** https://alltick.co/apis/en
 
+**Python 3.10+：** [AllTick 官方 Python SDK](https://github.com/AllTick-Official/alltick-python#install) 提供只读客户端 `AllTickClient`，可查询报价、历史 K 线和盘口，短时采样 WebSocket 实时推送，或将 K 线转为 pandas 数据表。
+
 ---
 
 ## 什么是 AllTick？
